@@ -1,3 +1,3 @@
 Chihuahua
-Juarez 
+Hidalgo (Cambio desde GitHub)
 Camargo
